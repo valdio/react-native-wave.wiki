@@ -33,4 +33,26 @@ This method takes as parameters:
 5. Animation method. AnimationType.timing || AnimationType.decay || AnimationType.spring. Default Animated.timing.
 6. Animation easing function, to convey gradual acceleration and deceleration of animataions.
 
+Example:
+Simple fadeIn animation:
 
+```
+import {Wave, Animate} from 'react-native-wave'
+import Card from './components/Card'
+
+//usage ...
+<View style={styles.container}>
+  {
+    Wave(Card)
+      .applyAnimation(Animate.opacity)
+      .animate()
+  }
+</View>
+```
+Since the corresponding default values for the start and end value of the animations are 0 and 1, this example will animate the opacity of the card from 0 to 1 for 400ms, making a simple fadeIn animation.
+
+**Need a more complex example?**
+
+Lest make a more complex example. How about a bounce up animation for the card? Let's do it!
+
+... in progress
