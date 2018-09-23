@@ -160,3 +160,24 @@ import {Wave, Animate, Composing, AnimationType} from 'react-native-wave'
 </View>
 ```
 
+### In case of using a `decay` animation type. **DecayVelocity**
+
+In case of using an `AnimationType.decaty` animation curve, you need to specify a decay velocity for your animation. The decay curve animates a value from an initial velocity to zero based on a decay velocity, **[decay docs](https://facebook.github.io/react-native/docs/animated#decay)**. **The default decay velocity is set to 0.1**. 
+The following example shows how to apply a custom velocity.
+
+```
+import {Wave, Animate, Composing, AnimationType} from 'react-native-wave'
+
+<View style={styles.container}>
+  {
+    Wave(Card)
+     .applyAnimation(/*Some animation 1*/)
+     .applyAnimation(/*Some animation 2*/)
+     .applyAnimation(/*Some animation 3*/)
+     .applyDecayVelocity(0.07)
+     .animate()
+  }
+</View>
+```
+By using the `applyDecayVelocity()` method you can set the decay velocity of your animation to match your needs. 
+**CAUTION! The decay velocity is applied to all animations with the type of `decay` animation curve. At this point, this library does not support a custom decay velocity for different decay animations.**
