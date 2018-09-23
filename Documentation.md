@@ -55,4 +55,14 @@ Since the corresponding default values for the start and end value of the animat
 
 Lest make a more complex example. How about a bounce up animation for the card? Let's do it!
 
-... in progress
+```
+<View style={styles.container}>
+  {
+    Wave(Card)
+     .applyAnimation(Animate.marginBottom, 0, 60, 500, AnimationType.timing, Easing.elastic(5)))
+     .animate()
+  }
+</View>
+```
+In this example, we are animating the bottom margin of the component and applying an elastic animation for 500 ms.  During this time, the components bottom margin is animated from 0  to 60. 
+
