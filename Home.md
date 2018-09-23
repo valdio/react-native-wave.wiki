@@ -7,11 +7,7 @@ This React Native animation API is built on top of the Animated API that React N
 The idea behind this library is to take a more functional approach to handling animations in React Native. 
 The idea behind WAVE is not to generalize too much when building animations. The developer has 'full control' of the property he/she is trying to animate and the range input the properties are animated too. 
 
-WAVE does not limit or control you on what values you apply for the animation. You have a free hand on building your own animations. 
-
-
-## But remember!: 
-**With great power comes great responsibility.** So carefully assign the animation properties and values you feed to the library. 
+WAVE does not limit or control you on what values you apply for the animation. You have a free hand on building your own animations.  So carefully assign the animation properties and values you feed to the library. 
 
 Here is an example of what can go wrong if you are not careful:
 
