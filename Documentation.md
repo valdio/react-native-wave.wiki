@@ -2,7 +2,7 @@
 
 ### _react-native-wave documentation_
 
-WAVE is designed to work as a higher order component (HOC) and takes a more functional approach to building animated components in React Native.
+WAVE is designed to work as a higher order component (HOC) and takes a more functional approach to build animated components in React Native.
 
 ### WAVE HOC
 In order to run animation with WAVE import the Wave HOC and pass a React component to it.  WAVE will wrap the component with an Animated View layer and will run animations to the component through this View.  
@@ -89,3 +89,26 @@ With WAVE is easy to apply multiple animations. WAVE is built on the idea of app
 ```
 
 ![Combine animations](https://github.com/valdio/react-native-wave/blob/master/images/fadein-bounce.gif)
+
+### Applying default Easing 
+
+If you are looking to apply a default Easing function to all your "applied animations" to your component you can do so through the `.applyEasing()` method. This is fairly simple as follows:
+
+```
+<View style={styles.container}>
+  {
+    Wave(Card)
+     .applyAnimation(/*Some animation 1*/)
+     .applyAnimation(/*Some animation 2*/)
+     .applyAnimation(/*Some animation 3*/)
+     .applyEasing(Easing.bounce())
+     .animate()
+  }
+</View>
+```
+
+In this example we are applying an `Easing.bounce()` easing curve to all your applied animations. 
+**Caution!**
+The `applyEasing()` is applied to all animations which **do not** have an Easing function applied in the  `applyAnimation()` method. _So if you want to set a custom easing to specific animations include your easing function in the `applyAnimation()` method._
+ 
+
