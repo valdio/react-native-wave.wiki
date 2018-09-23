@@ -26,11 +26,11 @@ This example does not run any animations since there are none applied to the HOC
 ### Apply animations
 In order to apply animations to the provided component utilize the `applyAnimation()` method. 
 This method takes as parameters:
-1. The property we are trying to animate. E.g. Animate.opacity, Animate.marginBottom, etc. **REQUIRED**,
-2. Starting value of the animation. Default value 0.
-3. Ending value of the animation. Default value 1.
-4. Duration of the animation. Default animation duration 400ms.
-5. Animation method. AnimationType.timing || AnimationType.decay || AnimationType.spring. Default Animated.timing.
+1. The property you are trying to animate. E.g. Animate.opacity, Animate.marginBottom, etc. **REQUIRED**,
+2. Starting value of the animation, `fromValue`. **Default value 0**. 
+3. Ending value of the animation, `toValue`. **Default value 1**. 
+4. Duration of the animation. **Default animation duration 400ms**.
+5. Animation method. AnimationType.timing || AnimationType.decay || AnimationType.spring. **Default Animated.timing**.
 6. Animation easing function, to convey gradual acceleration and deceleration of animataions.
 
 Example:
