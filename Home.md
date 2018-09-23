@@ -31,7 +31,7 @@ const AnimatedCard = Wave(Card)
 
 In this case, we are adding a bottom margin to the component from 0 to 30 in the matter of 1 second (1000 ms). 
 
-So what I mean by carefully setting the animation values to the library, is that you can add the range of the opacity animation same as the margin animation and therefore you will exceed the allowed range of the opacity property. Same goes for the margin animation, if you set a large value to the end value of the animation, for example, from 0 to 5000, the component will fly out of the screen. **So be warned!**
+So what I mean by carefully setting the animation values to the library, is that you can assign the range of the **opacity animation** same as the **margin animation** and therefore you will _exceed the allowed range of the opacity property_. Same goes for the margin animation, if you set a large value to the end value of the animation, for example, from 0 to 5000, the component will fly out of the screen. **So be warned!**
 
 
 
