@@ -31,7 +31,7 @@ This method takes as parameters:
 3. Ending value of the animation, `toValue`. **Default value 1**. 
 4. Duration of the animation. **Default animation duration 400ms**.
 5. Animation method. AnimationType.timing || AnimationType.decay || AnimationType.spring. **Default Animated.timing**.
-6. Animation easing function, to convey gradual acceleration and deceleration of animataions.
+6. Animation easing function, to convey gradual acceleration and deceleration of animations. Check the [react-native docs](https://facebook.github.io/react-native/docs/easing) for more info.
 
 Example:
 Simple fadeIn animation:
