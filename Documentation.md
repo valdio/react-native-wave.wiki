@@ -66,3 +66,5 @@ Lest make a more complex example. How about a bounce up animation for the card? 
 ```
 In this example, we are animating the bottom margin of the component and applying an elastic animation for 500 ms.  During this time, the components bottom margin is animated from 0  to 60. 
 
+In other words, the idea behind WAVE is simple. Set the **component** you want to apply animation too, specify what **style property** of this component you want animated (margin, padding, opacity, etc. **any style properties available in react-native**), set the `fromValue` & `toValue` of the animation, the **duration** of the animation, optional animation method/type and any **Easing function** that suits you. Then trigger `.animate()` to initialize the animation. 
+
