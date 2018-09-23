@@ -30,7 +30,7 @@ This method takes as parameters:
 2. Starting value of the animation, `fromValue`. **Default value 0**. 
 3. Ending value of the animation, `toValue`. **Default value 1**. 
 4. Duration of the animation. **Default animation duration 400ms**.
-5. Animation method. AnimationType.timing || AnimationType.decay || AnimationType.spring. **Default Animated.timing**.
+5. Animation method. AnimationType.timing || AnimationType.decay || AnimationType.spring. **Default Animated.timing**. If you are not sure what animation type to use check out the [documentation](https://facebook.github.io/react-native/docs/animated#configuring-animations) for more info.
 6. Animation easing function, to convey gradual acceleration and deceleration of animations. Check the [react-native docs](https://facebook.github.io/react-native/docs/easing) for more info.
 
 Example:
