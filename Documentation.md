@@ -58,6 +58,8 @@ Since the corresponding default values for the start and end value of the animat
 Lest make a more complex example. How about a bounce up animation for the card? Let's do it!
 
 ```
+import {Wave, Animate, Composing, AnimationType} from 'react-native-wave'
+
 <View style={styles.container}>
   {
     Wave(Card)
@@ -78,6 +80,8 @@ In other words, the idea behind WAVE is simple. Set the **component** you want t
 With WAVE is easy to apply multiple animations. WAVE is built on the idea of applying multiple animations to your components. This is done through `method changing`. Therefore you can apply multiple animations to the same component.  Here is a combination of both the previous examples. 
 
 ```
+import {Wave, Animate, Composing, AnimationType} from 'react-native-wave'
+
 <View style={styles.container}>
   {
     Wave(Card)
@@ -95,6 +99,8 @@ With WAVE is easy to apply multiple animations. WAVE is built on the idea of app
 If you are looking to apply a default Easing function to all your "applied animations" to your component you can do so through the `.applyEasing()` method. This is fairly simple as follows:
 
 ```
+import {Wave, Animate, Composing, AnimationType} from 'react-native-wave'
+
 <View style={styles.container}>
   {
     Wave(Card)
@@ -111,4 +117,25 @@ In this example we are applying an `Easing.bounce()` easing curve to all your ap
 **Caution!**
 The `applyEasing()` is applied to all animations which **do not** have an Easing function applied in the  `applyAnimation()` method. _So if you want to set a custom easing to specific animations include your easing function in the `applyAnimation()` method._
  
+### Composing Animations
+In simple words composing animation is the order in which the applied animations are executed. For example, animations can be executed at the same time, **in parallel** or one after another, **sequential** order. 
+**The default compositions used in this library is, parallel composition.**
+Check out the [reac-naive docs](https://facebook.github.io/react-native/docs/animated#composing-animations) for more info.
+
+To apply the composition to the animations you can do so as follows:
+
+```
+import {Wave, Animate, Composing, AnimationType} from 'react-native-wave'
+
+<View style={styles.container}>
+  {
+    Wave(Card)
+     .applyAnimation(/*Some animation 1*/)
+     .applyAnimation(/*Some animation 2*/)
+     .applyAnimation(/*Some animation 3*/)
+     .applyComposition(Composing.sequence)
+     .animate()
+  }
+</View>
+```
 
