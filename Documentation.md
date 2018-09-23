@@ -73,3 +73,19 @@ In this example, we are animating the bottom margin of the component and applyin
 **RECAP!**
 In other words, the idea behind WAVE is simple. Set the **component** you want to apply animation too, specify what **style property** of this component you want animated (margin, padding, opacity, etc. **any style properties available in react-native**), set the `fromValue` & `toValue` of the animation, the **duration** of the animation, optional animation method/type and any **Easing function** that suits you. Then trigger `.animate()` to initialize the animation. 
 
+## Combine animations
+
+With WAVE is easy to apply multiple animations. WAVE is built on the idea of applying multiple animations to your components. This is done through `method changing`. Therefore you can apply multiple animations to the same component.  Here is a combination of both the previous examples. 
+
+```
+<View style={styles.container}>
+  {
+    Wave(Card)
+     .applyAnimation(Animate.marginBottom, 0, 60, 500, AnimationType.timing, Easing.elastic(5)))
+     .applyAnimation(Animate.opacity, 0, 1, 500, AnimationType.spring)
+     .animate()
+  }
+</View>
+```
+
+![Combine animations](https://github.com/valdio/react-native-wave/blob/master/images/fadein-bounce.gif)
