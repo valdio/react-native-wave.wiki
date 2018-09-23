@@ -94,6 +94,27 @@ import {Wave, Animate, Composing, AnimationType} from 'react-native-wave'
 
 ![Combine animations](https://github.com/valdio/react-native-wave/blob/master/images/fadein-bounce.gif)
 
+### Applying default Animation type
+To apply a default animation type to all applied animations of your component you can utilize the `applyAnimationType()` method that takes as a parameter one of the three types of supported animations. Each type of animation has its own animation curve. To learn more about check the [animation types documentation](https://facebook.github.io/react-native/docs/animated#configuring-animations).
+Let's see an example:
+
+```
+import {Wave, Animate, Composing, AnimationType} from 'react-native-wave'
+
+<View style={styles.container}>
+  {
+    Wave(Card)
+     .applyAnimation(/*Some animation 1*/)
+     .applyAnimation(/*Some animation 2*/)
+     .applyAnimation(/*Some animation 3*/)
+     .applyAnimationType(AnimationType.spring)
+     .animate()
+  }
+</View>
+```
+This example applies a spring physics model to all the applied animations that **have not** been specified a type too. _If you want to apply a custom type to a specific animation you can apply it in the `applyAnimation()` method._ 
+
+
 ### Applying default Easing 
 
 If you are looking to apply a default Easing function to all your "applied animations" to your component you can do so through the `.applyEasing()` method. This is fairly simple as follows:
